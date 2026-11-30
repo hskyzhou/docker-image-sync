@@ -1,2 +1,2 @@
-temporalio/temporal:1.9.1
+redis:8.2.11
 # 此处一定要有一行空行
