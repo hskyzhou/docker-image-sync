@@ -1,2 +1,2 @@
-temporalio/temporal:1.28.1
+temporalio/auto-setup:1.28.1
 # 此处一定要有一行空行
