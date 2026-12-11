@@ -1,3 +1,2 @@
-temporalio/admin-tools:1.32.2
-temporalio/server:1.32.2
+python:3.12-slim
 # 此处一定要有一行空行
